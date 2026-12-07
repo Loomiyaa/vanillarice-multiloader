@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients":
+	[
+		"vanillarice:rice_grain",
+		"minecraft:carrot",
+		"minecraft:bowl"
+	],
+	"result":
+	{
+		"id": "vanillarice:fried_rice",
+		"count": 1
+	}
+}

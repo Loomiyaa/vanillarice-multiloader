@@ -8,15 +8,18 @@
         "${mod_author}"
     ],
     "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
+      "homepage": "https://github.com/Loomiyaa",
+      "sources": "https://github.com/Loomiyaa/VanillaRice"
     },
     "license": "${license}",
     "icon": "${mod_id}.png",
     "environment": "*",
     "entrypoints": {
         "main": [
-            "com.example.examplemod.ExampleMod"
+            "com.loomiyaa.vanillarice.FabricEntry"
+        ],
+        "client": [
+            "com.loomiyaa.vanillarice.FabricClient"
         ]
     },
     "mixins": [
@@ -33,4 +36,3 @@
         "another-mod": "*"
     }
 }
-  

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern":
+	[
+		"rrr",
+		"rrr",
+		"rrr"
+	],
+	"key":
+	{
+		"r": "vanillarice:rice_grain"
+	},	
+	"result":
+	{
+		"id": "vanillarice:rice_bag",
+		"count": 1
+	}
+}

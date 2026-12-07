@@ -1,0 +1,15 @@
+{
+	"item.vanillarice.rice_seeds": "Graine de riz",
+	"item.vanillarice.rice_grain": "Riz",
+	"item.vanillarice.rice_bowl": "Bol de riz",
+	"item.vanillarice.maki_sushi": "Maki Sushi",
+	"item.vanillarice.fried_rice": "Riz frit",
+	"item.vanillarice.mochi": "Mochi",
+	"item.vanillarice.rice_bag": "Sac de riz",
+
+	"item.vanillarice.rice_crop": "Plant de riz",
+
+	"itemGroup.vanillarice": "Riz",
+	
+	"langfile_author": "Gimly, Loomiyaa"
+}

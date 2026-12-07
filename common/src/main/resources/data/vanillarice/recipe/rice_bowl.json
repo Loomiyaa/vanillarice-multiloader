@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients":
+	[
+		"vanillarice:rice_grain",
+		"minecraft:bowl"
+	],
+	"result":
+	{
+		"id": "vanillarice:rice_bowl",
+		"count": 1
+	}
+}

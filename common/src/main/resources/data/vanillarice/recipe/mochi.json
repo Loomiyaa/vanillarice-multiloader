@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients":
+	[
+		"vanillarice:rice_grain",
+		"minecraft:sugar",
+		"minecraft:milk_bucket"
+	],
+	"result":
+	{
+		"id": "vanillarice:mochi",
+		"count": 3
+	}
+}
