@@ -7,12 +7,16 @@
     "authors": [
         "${mod_author}"
     ],
+    "contributors": [
+        "${credits}"
+    ],
     "contact": {
-      "homepage": "https://github.com/Loomiyaa",
-      "sources": "https://github.com/Loomiyaa/VanillaRice"
+      "homepage": "${mod_me_link}",
+      "sources": "${mod_sources_link}",
+      "issues": "${mod_sources_link}"
     },
     "license": "${license}",
-    "icon": "${mod_id}.png",
+    "icon": "assets/vanillarice/${mod_id}.png",
     "environment": "*",
     "entrypoints": {
         "main": [

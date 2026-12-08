@@ -50,7 +50,9 @@ processResources {
             'neoforge_version'             : neoforge_version,
             'neoforge_loader_version_range': neoforge_loader_version_range,
             'credits'                      : credits,
-            'java_version'                 : java_version
+            'java_version'                 : java_version,
+            'mod_me_link'                  : mod_me_link,
+            'mod_sources_link'             : mod_sources_link
     ]
 
     var jsonExpandProps = expandProps.collectEntries {

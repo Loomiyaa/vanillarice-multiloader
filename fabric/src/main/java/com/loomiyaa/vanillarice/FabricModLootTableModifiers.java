@@ -1,4 +1,4 @@
-package com.loomiyaa.vanillarice.util;
+package com.loomiyaa.vanillarice;
 
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import com.loomiyaa.vanillarice.item.ModItems;
@@ -14,7 +14,7 @@ import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.predicates.LocationCheck;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 
-public class ModLootTableModifiers
+public class FabricModLootTableModifiers
 {
     private static final float RICE_SEEDS_DROP_CHANCE = 0.125f;
 
